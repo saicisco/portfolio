@@ -96,6 +96,13 @@ QA Automation Engineer with over 5 years of experience specializing in architect
 - Playwright MCP
 - Cursor
 - Copilot
+- Claude Code
+- Augment Code
+- Git
+- Bitbucket
+- Jenkins
+- Linux
+- RabbitMQ
 
 ---
 

@@ -27,3 +27,6 @@ As a **Quality Assurance Automation Engineer** at **Xanadu Consultancy**, I buil
 - **CI/CD & Reporting:** Jenkins, Allure
 - **Version Control:** Git, Bitbucket
 - **Collaboration:** Jira, Confluence
+- **Infrastructure & Messaging:** Docker, Linux, RabbitMQ
+- **Data:** SQL
+- **AI Tools:** Claude Code

@@ -22,7 +22,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 import styles from './Hero.module.css';
-import { Github, Linkedin, Download, Mail, BriefcaseIcon, TestTube2, Cog, Users, Target, FlaskConical, Smartphone, Wand2, Box, Code2, GitBranch, Container, CloudCog, GitMerge, Workflow, Brain, Network, X } from 'lucide-react';
+import { Github, Linkedin, Download, Mail, BriefcaseIcon, TestTube2, Cog, Users, Target, FlaskConical, Smartphone, Wand2, Box, Code2, GitBranch, Container, CloudCog, GitMerge, Workflow, Brain, Network, X, Database, GitPullRequest, Hammer, Terminal, MessagesSquare, Bot, Sparkles } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 
 interface Skill {
@@ -50,6 +50,13 @@ const skillIcons: Record<string, React.ReactNode> = {
   githubActions: <GitMerge size={18} />,
   jira: <BriefcaseIcon size={18} />,
   postman: <GitBranch size={18} />,
+  sql: <Database size={18} />,
+  gitBitbucket: <GitPullRequest size={18} />,
+  jenkins: <Hammer size={18} />,
+  linux: <Terminal size={18} />,
+  rabbitmq: <MessagesSquare size={18} />,
+  claudeCode: <Bot size={18} />,
+  augmentCode: <Sparkles size={18} />,
 };
 
 const Hero = () => {

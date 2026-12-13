@@ -175,7 +175,10 @@ As a **Quality Assurance Automation Engineer** at **Xanadu Consultancy**, I buil
 - **Test Automation:** Python, pytest
 - **CI/CD & Reporting:** Jenkins, Allure
 - **Version Control:** Git, Bitbucket
-- **Collaboration:** Jira, Confluence`,
+- **Collaboration:** Jira, Confluence
+- **Infrastructure & Messaging:** Docker, Linux, RabbitMQ
+- **Data:** SQL
+- **AI Tools:** Claude Code`,
         },
         {
           title: 'Software Quality Assurance Test Engineer',
@@ -430,6 +433,34 @@ This role strengthened my ability to work in fast-paced Agile teams, ensured con
         name: 'Postman',
         description: 'Designing and executing API test collections to validate backend services independently from the UI.',
       },
+      sql: {
+        name: 'SQL',
+        description: 'Querying databases to validate data and support root cause analysis.',
+      },
+      gitBitbucket: {
+        name: 'Git & Bitbucket',
+        description: 'Version control with branching, pull requests, and code reviews.',
+      },
+      jenkins: {
+        name: 'Jenkins',
+        description: 'Running automated tests in Jenkins CI/CD pipelines.',
+      },
+      linux: {
+        name: 'Linux',
+        description: 'Testing and troubleshooting applications in Linux environments.',
+      },
+      rabbitmq: {
+        name: 'RabbitMQ',
+        description: 'Message broker used for asynchronous communication between services.',
+      },
+      claudeCode: {
+        name: 'Claude Code',
+        description: 'AI coding assistant I use in my current work.',
+      },
+      augmentCode: {
+        name: 'Augment Code',
+        description: 'AI coding assistant I have used previously.',
+      },
     },
   },
   es: {
@@ -531,7 +562,10 @@ Como **Ingeniero de Automatización de QA** en **Xanadu Consultancy**, construyo
 - **Automatización de pruebas:** Python, pytest
 - **CI/CD y reportes:** Jenkins, Allure
 - **Control de versiones:** Git, Bitbucket
-- **Colaboración:** Jira, Confluence`,
+- **Colaboración:** Jira, Confluence
+- **Infraestructura y mensajería:** Docker, Linux, RabbitMQ
+- **Datos:** SQL
+- **Herramientas de IA:** Claude Code`,
         },
         {
           title: 'Ingeniero de Pruebas de Garantía de Calidad de Software',
@@ -785,6 +819,34 @@ Este rol fortaleció mi capacidad para trabajar en equipos Ágiles de ritmo ráp
       postman: {
         name: 'Postman',
         description: 'Diseñando y ejecutando colecciones de pruebas de API para validar servicios backend independientemente de la UI.',
+      },
+      sql: {
+        name: 'SQL',
+        description: 'Consultas a bases de datos para validar datos y apoyar el análisis de causa raíz.',
+      },
+      gitBitbucket: {
+        name: 'Git y Bitbucket',
+        description: 'Control de versiones con ramas, pull requests y revisiones de código.',
+      },
+      jenkins: {
+        name: 'Jenkins',
+        description: 'Ejecución de pruebas automatizadas en pipelines CI/CD de Jenkins.',
+      },
+      linux: {
+        name: 'Linux',
+        description: 'Pruebas y resolución de problemas de aplicaciones en entornos Linux.',
+      },
+      rabbitmq: {
+        name: 'RabbitMQ',
+        description: 'Broker de mensajería para la comunicación asíncrona entre servicios.',
+      },
+      claudeCode: {
+        name: 'Claude Code',
+        description: 'Asistente de programación con IA que uso en mi trabajo actual.',
+      },
+      augmentCode: {
+        name: 'Augment Code',
+        description: 'Asistente de programación con IA que he usado anteriormente.',
       },
     },
   },

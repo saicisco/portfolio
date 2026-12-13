@@ -35,7 +35,7 @@ import { useLanguage } from '@/i18n/LanguageContext';
 
 const projectDetails = [
   {
-    tech: ["Python", "pytest", "Jenkins", "Allure", "Bitbucket", "Jira"],
+    tech: ["Python", "pytest", "Jenkins", "Allure", "Bitbucket", "Jira", "Git", "Docker", "Linux", "SQL", "RabbitMQ", "Claude Code"],
     link: "#portfolio",
     github: undefined,
   },
