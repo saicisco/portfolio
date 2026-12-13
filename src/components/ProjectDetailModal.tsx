@@ -50,7 +50,8 @@ const ProjectDetailModal = ({ project, onClose }: ProjectDetailModalProps) => {
             <h2>{project.title}</h2>
           </div>
           <div className={styles.markdownContent}>
-            <Markdown>{project.detailContent}</Markdown>
+            {/* The header above already shows the title, so drop the markdown's leading H1 */}
+            <Markdown>{project.detailContent?.replace(/^# .*\n+/, '')}</Markdown>
           </div>
         </div>
       </div>

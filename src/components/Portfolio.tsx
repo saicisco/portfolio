@@ -20,6 +20,7 @@
  * - detailContent: Full markdown content for detailed view
  * 
  * Featured projects (from most recent to oldest):
+ * - API Test Automation (Xanadu Consultancy)
  * - Industrial Automation V&V System (Tetra Pak)
  * - CI/CD Test Automation Pipeline (Cemantica)
  * - Multi-Platform QA Testing Suite (Tudip Technologies)
@@ -33,6 +34,11 @@ import type { Project } from '@/types';
 import { useLanguage } from '@/i18n/LanguageContext';
 
 const projectDetails = [
+  {
+    tech: ["Python", "pytest", "Jenkins", "Allure", "Bitbucket", "Jira"],
+    link: "#portfolio",
+    github: undefined,
+  },
   {
     tech: ["Beckhoff PLC", "TwinCAT", "Azure DevOps", "Linux", "SQL", "Docker"],
     link: "#portfolio",

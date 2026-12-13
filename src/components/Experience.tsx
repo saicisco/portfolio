@@ -18,6 +18,7 @@
  * - logo: Optional company logo image path
  * 
  * Includes positions at:
+ * - Xanadu Consultancy (QA Automation Engineer)
  * - Tetrapak (QA Test Specialist)
  * - Cemantica (QA Specialist)
  * - Tudip Technologies (QA Engineer)
@@ -28,6 +29,7 @@ import styles from './Experience.module.css';
 import { useLanguage } from '@/i18n/LanguageContext';
 
 const logos = [
+  "logos/xanadu.png",
   "logos/tetrapak.png",
   "logos/cemantica.jpg",
   "logos/tudip.jpg",
@@ -56,8 +58,8 @@ const Experience = () => {
               </div>
               <div className={styles.cardBody}>
                 <ul className={styles.descriptionList}>
-                  {job.description.split('. ').map((sentence, i) => (
-                    sentence && <li key={i}>{sentence}.</li>
+                  {job.description.split(/(?<=\.)\s+/).map((sentence, i) => (
+                    sentence && <li key={i}>{sentence}</li>
                   ))}
                 </ul>
               </div>

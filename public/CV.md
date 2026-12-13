@@ -14,6 +14,16 @@ QA Automation Engineer with over 5 years of experience specializing in architect
 
 ## Experience
 
+### Xanadu Consultancy - Cork, Ireland - Remote
+**Quality Assurance Automation Engineer**  
+*03/2026 - Present*
+
+- Design and maintain scalable API test suites using Python and pytest, reducing manual regression effort and increasing coverage across critical platform features.
+- Integrate automated test execution into Jenkins CI/CD pipelines with Allure reporting, improving visibility into test results and defect traceability.
+- Work cross-functionally with backend development and QA teams using Bitbucket (Git branching, PRs, code reviews) to align test coverage with feature delivery.
+- Track and report test progress through Jira and Confluence, supporting clear communication between QA and development teams.
+- Contribute to a fully remote, cross-functional team delivering consistent quality across a regulated, high-availability product.
+
 ### Tetrapak - Modena, Italy - Hybrid
 **Quality Assurance Test Specialist**  
 *11/2024 - 11/2025*

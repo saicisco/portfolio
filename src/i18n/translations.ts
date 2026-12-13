@@ -98,14 +98,21 @@ export const translations: Record<Language, Translations> = {
       heading: 'About Me',
       paragraphs: [
         'Automation QA Engineer with 5+ years of experience across web, mobile, cloud, and industrial automation systems. Strong background in manual testing foundations, with a clear progression into test automation, CI/CD integration, and system-level quality assurance.',
-        'Currently working as a Software Quality Assurance Test Engineer at Tetra Pak, performing Verification & Validation (V&V) of industrial automation solutions using Beckhoff and TwinCAT PLCs. My work includes system-level testing on cloud-deployed Linux (CentOS) environments, validating functional and safety requirements, and analyzing SQL-based logs to support root cause analysis and defect resolution.',
-        'Previously at Cemantica, I owned the end-to-end QA process and built automation frameworks using Playwright (including MCP) with TypeScript, fully integrated into Azure DevOps CI/CD pipelines. This enabled automated regression testing and improved release reliability.',
+        'Currently working as a Quality Assurance Automation Engineer at Xanadu Consultancy, building and maintaining API test automation in Python and pytest for a high-traffic betting platform, integrated into Jenkins CI/CD pipelines with Allure reporting.',
+        'Previously, as a Software Quality Assurance Test Engineer at Tetra Pak, I performed Verification & Validation (V&V) of industrial automation solutions using Beckhoff and TwinCAT PLCs. My work included system-level testing on cloud-deployed Linux (CentOS) environments, validating functional and safety requirements, and analyzing SQL-based logs to support root cause analysis and defect resolution.',
+        'Before that, at Cemantica, I owned the end-to-end QA process and built automation frameworks using Playwright (including MCP) with TypeScript, fully integrated into Azure DevOps CI/CD pipelines. This enabled automated regression testing and improved release reliability.',
         'Earlier in my career, I built strong QA fundamentals through hands-on manual, API, and cross-platform testing across web and mobile applications, working in Agile/Scrum environments and collaborating closely with developers and product teams.',
       ],
     },
     experience: {
       heading: 'Professional Experience',
       jobs: [
+        {
+          role: 'Quality Assurance Automation Engineer',
+          company: 'Xanadu Consultancy - Cork, Ireland',
+          duration: '03/2026 - Present',
+          description: 'Building and maintaining API test automation for a high-traffic betting platform, working within an agile team. Design and maintain scalable API test suites using Python and pytest, reducing manual regression effort and increasing coverage across critical platform features. Integrate automated test execution into Jenkins CI/CD pipelines with Allure reporting, improving visibility into test results and defect traceability. Work cross-functionally with backend development and QA teams using Bitbucket (Git branching, PRs, code reviews) to align test coverage with feature delivery. Track and report test progress through Jira and Confluence, supporting clear communication between QA and development teams. Contribute to a fully remote, cross-functional team delivering consistent quality across a regulated, high-availability product.',
+        },
         {
           role: 'Quality Assurance Test Specialist',
           company: 'Tetrapak - Modena, Italy',
@@ -136,6 +143,40 @@ export const translations: Record<Language, Translations> = {
       heading: 'Featured Projects',
       viewDetails: 'View full details',
       projects: [
+        {
+          title: 'Quality Assurance Automation Engineer',
+          company: 'Xanadu Consultancy',
+          description: 'Building and maintaining API test automation for a high-traffic betting platform with Python and pytest, integrated into Jenkins CI/CD pipelines with Allure reporting.',
+          detailContent: `# Quality Assurance Automation Engineer – Xanadu Consultancy
+
+**Period:** Mar 2026 – Present  
+**Location:** Cork, County Cork, Ireland · Remote  
+**Role Type:** Full-time
+
+---
+
+## Role Overview
+As a **Quality Assurance Automation Engineer** at **Xanadu Consultancy**, I build and maintain **API test automation** for a high-traffic betting platform, working within an agile team in a regulated, high-availability environment.
+
+---
+
+## Key Responsibilities & Contributions
+
+- 🧪 Design and maintain scalable **API test suites** using **Python and pytest**, reducing manual regression effort and increasing coverage across critical platform features
+- ⚙️ Integrate automated test execution into **Jenkins CI/CD pipelines** with **Allure** reporting, improving visibility into test results and defect traceability
+- 🔗 Work cross-functionally with backend development and QA teams using **Bitbucket** (Git branching, PRs, code reviews) to align test coverage with feature delivery
+- 📋 Track and report test progress through **Jira and Confluence**, supporting clear communication between QA and development teams
+- 🌍 Contribute to a fully remote, cross-functional team delivering consistent quality
+
+---
+
+## Tools & Technologies
+
+- **Test Automation:** Python, pytest
+- **CI/CD & Reporting:** Jenkins, Allure
+- **Version Control:** Git, Bitbucket
+- **Collaboration:** Jira, Confluence`,
+        },
         {
           title: 'Software Quality Assurance Test Engineer',
           company: 'Tetra Pak',
@@ -413,14 +454,21 @@ This role strengthened my ability to work in fast-paced Agile teams, ensured con
       heading: 'Sobre Mí',
       paragraphs: [
         'Ingeniero de QA de Automatización con más de 5 años de experiencia en sistemas web, móviles, cloud e industriales. Sólida experiencia en pruebas manuales, con una clara progresión hacia la automatización de pruebas, integración CI/CD y aseguramiento de calidad a nivel de sistema.',
-        'Actualmente trabajo como Ingeniero de Pruebas de Aseguramiento de Calidad de Software en Tetra Pak, realizando Verificación y Validación (V&V) de soluciones de automatización industrial utilizando PLCs Beckhoff y TwinCAT. Mi trabajo incluye pruebas a nivel de sistema en entornos Linux (CentOS) desplegados en la nube, validación de requisitos funcionales y de seguridad, y análisis de logs basados en SQL para apoyar el análisis de causa raíz y la resolución de defectos.',
-        'Anteriormente en Cemantica, supervisé el proceso de QA de principio a fin y construí frameworks de automatización utilizando Playwright (incluyendo MCP) con TypeScript, completamente integrado en pipelines CI/CD de Azure DevOps. Esto permitió pruebas de regresión automatizadas y mejoró la confiabilidad de los lanzamientos.',
+        'Actualmente trabajo como Ingeniero de Automatización de QA en Xanadu Consultancy, construyendo y manteniendo la automatización de pruebas de API con Python y pytest para una plataforma de apuestas de alto tráfico, integrada en pipelines CI/CD de Jenkins con reportes de Allure.',
+        'Anteriormente, como Ingeniero de Pruebas de Aseguramiento de Calidad de Software en Tetra Pak, realicé Verificación y Validación (V&V) de soluciones de automatización industrial utilizando PLCs Beckhoff y TwinCAT. Mi trabajo incluyó pruebas a nivel de sistema en entornos Linux (CentOS) desplegados en la nube, validación de requisitos funcionales y de seguridad, y análisis de logs basados en SQL para apoyar el análisis de causa raíz y la resolución de defectos.',
+        'Antes, en Cemantica, supervisé el proceso de QA de principio a fin y construí frameworks de automatización utilizando Playwright (incluyendo MCP) con TypeScript, completamente integrado en pipelines CI/CD de Azure DevOps. Esto permitió pruebas de regresión automatizadas y mejoró la confiabilidad de los lanzamientos.',
         'Al inicio de mi carrera, construí sólidos fundamentos de QA a través de pruebas manuales prácticas, API y pruebas multiplataforma en aplicaciones web y móviles, trabajando en entornos Agile/Scrum y colaborando estrechamente con desarrolladores y equipos de producto.',
       ],
     },
     experience: {
       heading: 'Experiencia Profesional',
       jobs: [
+        {
+          role: 'Ingeniero de Automatización de QA',
+          company: 'Xanadu Consultancy - Cork, Irlanda',
+          duration: '03/2026 - Actualidad',
+          description: 'Construyo y mantengo la automatización de pruebas de API para una plataforma de apuestas de alto tráfico, trabajando en un equipo ágil. Diseño y mantengo suites de pruebas de API escalables con Python y pytest, reduciendo el esfuerzo de regresión manual y aumentando la cobertura de las funcionalidades críticas de la plataforma. Integro la ejecución de pruebas automatizadas en pipelines CI/CD de Jenkins con reportes de Allure, mejorando la visibilidad de los resultados y la trazabilidad de defectos. Colaboro con los equipos de desarrollo backend y QA usando Bitbucket (ramas Git, PRs, revisiones de código) para alinear la cobertura de pruebas con la entrega de funcionalidades. Hago seguimiento y reporto el avance de las pruebas en Jira y Confluence, facilitando la comunicación entre los equipos de QA y desarrollo. Formo parte de un equipo multidisciplinario totalmente remoto que entrega calidad constante en un producto regulado y de alta disponibilidad.',
+        },
         {
           role: 'Especialista en Pruebas de Garantía de Calidad',
           company: 'Tetrapak - Módena, Italia',
@@ -451,6 +499,40 @@ This role strengthened my ability to work in fast-paced Agile teams, ensured con
       heading: 'Proyectos Destacados',
       viewDetails: 'Ver detalles completos',
       projects: [
+        {
+          title: 'Ingeniero de Automatización de QA',
+          company: 'Xanadu Consultancy',
+          description: 'Construyo y mantengo la automatización de pruebas de API para una plataforma de apuestas de alto tráfico con Python y pytest, integrada en pipelines CI/CD de Jenkins con reportes de Allure.',
+          detailContent: `# Ingeniero de Automatización de QA – Xanadu Consultancy
+
+**Periodo:** Mar 2026 – Actualidad  
+**Ubicación:** Cork, Condado de Cork, Irlanda · Remoto  
+**Tipo de puesto:** Tiempo completo
+
+---
+
+## Resumen del puesto
+Como **Ingeniero de Automatización de QA** en **Xanadu Consultancy**, construyo y mantengo la **automatización de pruebas de API** para una plataforma de apuestas de alto tráfico, trabajando en un equipo ágil en un entorno regulado y de alta disponibilidad.
+
+---
+
+## Responsabilidades y contribuciones clave
+
+- 🧪 Diseño y mantengo **suites de pruebas de API** escalables con **Python y pytest**, reduciendo el esfuerzo de regresión manual y aumentando la cobertura de las funcionalidades críticas
+- ⚙️ Integro la ejecución de pruebas automatizadas en **pipelines CI/CD de Jenkins** con reportes de **Allure**, mejorando la visibilidad de los resultados y la trazabilidad de defectos
+- 🔗 Colaboro con los equipos de desarrollo backend y QA usando **Bitbucket** (ramas Git, PRs, revisiones de código) para alinear la cobertura de pruebas con la entrega de funcionalidades
+- 📋 Hago seguimiento y reporto el avance de las pruebas en **Jira y Confluence**, facilitando la comunicación entre QA y desarrollo
+- 🌍 Formo parte de un equipo multidisciplinario totalmente remoto que entrega calidad constante
+
+---
+
+## Herramientas y tecnologías
+
+- **Automatización de pruebas:** Python, pytest
+- **CI/CD y reportes:** Jenkins, Allure
+- **Control de versiones:** Git, Bitbucket
+- **Colaboración:** Jira, Confluence`,
+        },
         {
           title: 'Ingeniero de Pruebas de Garantía de Calidad de Software',
           company: 'Tetra Pak',

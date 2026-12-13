@@ -50,6 +50,8 @@
     width: 100%;
     position: relative;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
     border: 1px solid var(--surface2-color);
     animation: slideUp 0.3s ease-out;
 }
@@ -90,7 +92,7 @@
 
 .content {
     overflow-y: auto;
-    max-height: 90vh;
+    min-height: 0;
     padding: 2.5rem;
 }
 
